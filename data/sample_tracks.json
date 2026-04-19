@@ -1,0 +1,322 @@
+[
+  {
+    "id": "track_001",
+    "title": "Neon Dreams",
+    "artist": "Synthwave Collective",
+    "genre": ["synthwave", "electronic"],
+    "mood": ["nostalgic", "energetic"],
+    "tempo": 120,
+    "duration_sec": 210,
+    "tags": ["80s", "retro", "synth", "night-drive"],
+    "features": {
+      "danceability": 0.8,
+      "energy": 0.7,
+      "valence": 0.6,
+      "acousticness": 0.1
+    }
+  },
+  {
+    "id": "track_002",
+    "title": "Midnight Rain",
+    "artist": "Ambient Echo",
+    "genre": ["ambient", "chillout"],
+    "mood": ["calm", "melancholic"],
+    "tempo": 75,
+    "duration_sec": 285,
+    "tags": ["rain", "night", "piano", "relaxing"],
+    "features": {
+      "danceability": 0.3,
+      "energy": 0.2,
+      "valence": 0.3,
+      "acousticness": 0.6
+    }
+  },
+  {
+    "id": "track_003",
+    "title": "Electric Pulse",
+    "artist": "Circuit Breaker",
+    "genre": ["edm", "techno"],
+    "mood": ["energetic", "euphoric"],
+    "tempo": 140,
+    "duration_sec": 195,
+    "tags": ["club", "bass", "drops", "festival"],
+    "features": {
+      "danceability": 0.9,
+      "energy": 0.95,
+      "valence": 0.8,
+      "acousticness": 0.05
+    }
+  },
+  {
+    "id": "track_004",
+    "title": "Forest Lullaby",
+    "artist": "Nature Sounds AI",
+    "genre": ["ambient", "nature"],
+    "mood": ["calm", "peaceful"],
+    "tempo": 60,
+    "duration_sec": 360,
+    "tags": ["birds", "forest", "sleep", "meditation"],
+    "features": {
+      "danceability": 0.2,
+      "energy": 0.1,
+      "valence": 0.5,
+      "acousticness": 0.95
+    }
+  },
+  {
+    "id": "track_005",
+    "title": "Jazz Noir",
+    "artist": "Blue Note Bots",
+    "genre": ["jazz", "lo-fi"],
+    "mood": ["moody", "relaxed"],
+    "tempo": 90,
+    "duration_sec": 240,
+    "tags": ["piano", "smoky-bar", "late-night", " saxophone"],
+    "features": {
+      "danceability": 0.5,
+      "energy": 0.4,
+      "valence": 0.3,
+      "acousticness": 0.7
+    }
+  },
+  {
+    "id": "track_006",
+    "title": "Solar Flare",
+    "artist": "Cosmic Ray",
+    "genre": ["space-rock", "psychedelic"],
+    "mood": ["powerful", "trippy"],
+    "tempo": 130,
+    "duration_sec": 320,
+    "tags": ["space", "guitar", "solar", "long-form"],
+    "features": {
+      "danceability": 0.6,
+      "energy": 0.85,
+      "valence": 0.7,
+      "acousticness": 0.15
+    }
+  },
+  {
+    "id": "track_007",
+    "title": "Chillwave Sunset",
+    "artist": "Pacific Dreams",
+    "genre": ["chillwave", "indie"],
+    "mood": ["nostalgic", "chill"],
+    "tempo": 100,
+    "duration_sec": 225,
+    "tags": ["beach", "summer", "vapor", "retrowave"],
+    "features": {
+      "danceability": 0.6,
+      "energy": 0.4,
+      "valence": 0.7,
+      "acousticness": 0.3
+    }
+  },
+  {
+    "id": "track_008",
+    "title": "Bass Drop Zone",
+    "artist": "Sub Frequencies",
+    "genre": ["dubstep", "bass-music"],
+    "mood": ["intense", "dark"],
+    "tempo": 140,
+    "duration_sec": 180,
+    "tags": ["wobble", "bass", "heavy", "drums"],
+    "features": {
+      "danceability": 0.85,
+      "energy": 0.98,
+      "valence": 0.4,
+      "acousticness": 0.02
+    }
+  },
+  {
+    "id": "track_009",
+    "title": "Acoustic Morning",
+    "artist": "Folk Algorithm",
+    "genre": ["acoustic", "folk"],
+    "mood": ["peaceful", "happy"],
+    "tempo": 95,
+    "duration_sec": 200,
+    "tags": ["guitar", "morning", "sunshine", "singing"],
+    "features": {
+      "danceability": 0.7,
+      "energy": 0.5,
+      "valence": 0.8,
+      "acousticness": 0.9
+    }
+  },
+  {
+    "id": "track_010",
+    "title": "Cyberpunk Alley",
+    "artist": "Neon District",
+    "genre": ["synthwave", "industrial"],
+    "mood": ["dark", "energetic"],
+    "tempo": 125,
+    "duration_sec": 235,
+    "tags": ["city", "rain", "cyber", "gritty"],
+    "features": {
+      "danceability": 0.75,
+      "energy": 0.8,
+      "valence": 0.35,
+      "acousticness": 0.08
+    }
+  },
+  {
+    "id": "track_011",
+    "title": "Meditation Garden",
+    "artist": "Zen Generator",
+    "genre": ["new-age", "ambient"],
+    "mood": ["calm", "spiritual"],
+    "tempo": 50,
+    "duration_sec": 420,
+    "tags": ["meditation", "flute", "nature", "healing"],
+    "features": {
+      "danceability": 0.25,
+      "energy": 0.15,
+      "valence": 0.6,
+      "acousticness": 0.85
+    }
+  },
+  {
+    "id": "track_012",
+    "title": "Rave Resurrection",
+    "artist": "Techno Rebels",
+    "genre": ["techno", "hardtechno"],
+    "mood": ["euphoric", "hypnotic"],
+    "tempo": 150,
+    "duration_sec": 380,
+    "tags": ["rave", "repeating", "warehouse", "pulsing"],
+    "features": {
+      "danceability": 0.9,
+      "energy": 0.97,
+      "valence": 0.65,
+      "acousticness": 0.01
+    }
+  },
+  {
+    "id": "track_013",
+    "title": "Lo-Fi Study Beats",
+    "artist": "Chillhop Lab",
+    "genre": ["lo-fi", "hip-hop"],
+    "mood": ["focused", "relaxed"],
+    "tempo": 85,
+    "duration_sec": 180,
+    "tags": ["study", "coffee", "rain", "chill"],
+    "features": {
+      "danceability": 0.75,
+      "energy": 0.4,
+      "valence": 0.55,
+      "acousticness": 0.6
+    }
+  },
+  {
+    "id": "track_014",
+    "title": "Epic Orchestra",
+    "artist": "Cinema Score AI",
+    "genre": ["orchestral", "cinematic"],
+    "mood": ["dramatic", "powerful"],
+    "tempo": 110,
+    "duration_sec": 290,
+    "tags": ["strings", " horns", "epic", "movie"],
+    "features": {
+      "danceability": 0.4,
+      "energy": 0.8,
+      "valence": 0.5,
+      "acousticness": 0.7
+    }
+  },
+  {
+    "id": "track_015",
+    "title": "Deep House Vibes",
+    "artist": "Groove Theory",
+    "genre": ["deep-house", "house"],
+    "mood": ["groovy", "chill"],
+    "tempo": 122,
+    "duration_sec": 265,
+    "tags": ["groove", "summer", "terrace", "bassline"],
+    "features": {
+      "danceability": 0.85,
+      "energy": 0.6,
+      "valence": 0.7,
+      "acousticness": 0.2
+    }
+  },
+  {
+    "id": "track_016",
+    "title": "Dreamy Pop",
+    "artist": "Sugar Coated",
+    "genre": ["pop", "dream-pop"],
+    "mood": ["happy", "dreamy"],
+    "tempo": 110,
+    "duration_sec": 195,
+    "tags": ["catchy", "synth", "love", "summer"],
+    "features": {
+      "danceability": 0.8,
+      "energy": 0.65,
+      "valence": 0.9,
+      "acousticness": 0.25
+    }
+  },
+  {
+    "id": "track_017",
+    "title": "Dark Ambient",
+    "artist": "Void Walker",
+    "genre": ["dark-ambient", "drone"],
+    "mood": ["dark", "contemplative"],
+    "tempo": 40,
+    "duration_sec": 480,
+    "tags": ["drones", "scary", "space", "texture"],
+    "features": {
+      "danceability": 0.1,
+      "energy": 0.2,
+      "valence": 0.15,
+      "acousticness": 0.5
+    }
+  },
+  {
+    "id": "track_018",
+    "title": "Reggae Sunrise",
+    "artist": "Island Algorithms",
+    "genre": ["reggae", "caribbean"],
+    "mood": ["happy", "chill"],
+    "tempo": 78,
+    "duration_sec": 230,
+    "tags": ["beach", "sun", "vibes", "ska"],
+    "features": {
+      "danceability": 0.9,
+      "energy": 0.55,
+      "valence": 0.95,
+      "acousticness": 0.45
+    }
+  },
+  {
+    "id": "track_019",
+    "title": "Metal Storm",
+    "artist": "Algorithm Aggressif",
+    "genre": ["metal", " heavy-metal"],
+    "mood": ["intense", "powerful"],
+    "tempo": 160,
+    "duration_sec": 275,
+    "tags": ["guitar", "drums", "heavy", "riff"],
+    "features": {
+      "danceability": 0.55,
+      "energy": 0.98,
+      "valence": 0.5,
+      "acousticness": 0.05
+    }
+  },
+  {
+    "id": "track_020",
+    "title": "Bossa Nova Sunset",
+    "artist": "Rio Recursivo",
+    "genre": ["bossa-nova", "jazz"],
+    "mood": ["relaxed", "happy"],
+    "tempo": 120,
+    "duration_sec": 215,
+    "tags": ["brazil", "guitar", "beach", "smooth"],
+    "features": {
+      "danceability": 0.7,
+      "energy": 0.45,
+      "valence": 0.8,
+      "acousticness": 0.65
+    }
+  }
+]

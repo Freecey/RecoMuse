@@ -1,0 +1,19 @@
+# RecoMuse — Dependencies
+numpy>=1.24.0
+matplotlib>=3.7.0
+pytest>=7.0.0
+jupyter>=1.0.0
+
+# Audio metadata
+mutagen>=1.47.0
+Pillow>=10.0.0
+
+# CLI
+rich>=13.0.0
+click>=8.0.0
+
+# Web Dashboard
+flask>=3.0.0
+
+# Spotify API
+spotipy>=2.26.0
